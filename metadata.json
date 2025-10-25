@@ -1,0 +1,7 @@
+{
+  "name": "Memo Flashcards",
+  "description": "An intelligent vocabulary memorization app that uses a spaced repetition system (SRS) to help you learn effectively. Enhance your learning with an AI helper that provides example sentences, alternatives, and image associations for each word or phrase.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
